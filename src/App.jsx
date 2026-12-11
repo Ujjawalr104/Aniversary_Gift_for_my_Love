@@ -192,7 +192,7 @@ function App() {
   // Render an individual photo page
   const renderPhotoPage = (number, side) => {
     const lyric = pages[number - 1];
-    const imagePath = `/images/${imageOrder[number - 1]}.jpeg`;
+    const imagePath = `${import.meta.env.BASE_URL}images/${imageOrder[number - 1]}.jpeg`;
 
     return (
       <div
@@ -283,7 +283,7 @@ function App() {
 
           <div className="turn-photo">
             <img
-              src={`/images/${imageOrder[number - 1]}.jpeg`}
+              src={`${import.meta.env.BASE_URL}images/${imageOrder[number - 1]}.jpeg`}
               alt={`Memory ${number}`}
             />
           </div>
@@ -315,7 +315,7 @@ function App() {
     >
       <audio
         ref={audioRef}
-        src="/audio/pal-pal-dil-ke-paas.mp3"
+        src={`${import.meta.env.BASE_URL}audio/pal-pal-dil-ke-paas.mp3`}
         preload="auto"
       />
 
